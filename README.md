@@ -3,6 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11-3776ab?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Pipeline-f7931e?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
+[![App](https://img.shields.io/badge/Streamlit-App%20Online-success?style=for-the-badge&logo=streamlit&logoColor=white)](https://customersegmentationonlineretail-rshyqxudsscgzmsg82a2vi.streamlit.app/)
 [![KMeans](https://img.shields.io/badge/KMeans-k%3D4-6c5ce7?style=for-the-badge)](https://scikit-learn.org/stable/modules/clustering.html)
 [![RFM](https://img.shields.io/badge/RFM-Analysis-00b894?style=for-the-badge)](https://en.wikipedia.org/wiki/RFM_(market_research))
 [![SciPy](https://img.shields.io/badge/SciPy-Kruskal--Wallis-189fdd?style=for-the-badge)](https://scipy.org)
@@ -13,7 +14,7 @@
 > de features **RFM**, `Pipeline` sklearn (`log1p → StandardScaler → KMeans`)
 > e comparação rigorosa **KMeans vs DBSCAN**.
 
-🔗 **[Acessar App no Streamlit Cloud](#)** _(atualizar após deploy)_
+🔗 **[Acessar App no Streamlit Cloud](https://customersegmentationonlineretail-rshyqxudsscgzmsg82a2vi.streamlit.app/)**
 
 ---
 
