@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Ambiente
+.env
+venv/
+.venv/
+
+
+# O Streamlit Cloud prioriza environment.yml (conda) sobre requirements.txt e quebra a instalação. Manter fora do versionamento.
+environment.yml
+
+# Dados brutos (grande, não versionar)
+data/raw/*.xlsx
+data/processed/transacoes_brutas.parquet
+
+# Jupyter
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db

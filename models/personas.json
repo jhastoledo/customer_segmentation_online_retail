@@ -1,0 +1,22 @@
+{
+  "0": {
+    "nome": "Campeões",
+    "descricao": "Compram recente, frequente e muito — 20% dos clientes, ~74% da receita",
+    "acao": "Fidelizar e recompensar — programa VIP, acesso antecipado"
+  },
+  "1": {
+    "nome": "Perdidos",
+    "descricao": "Sumiram há mais de 1 ano, compra única e baixo valor — reativação difícil",
+    "acao": "Campanha de reativação de baixo custo ou descontinuar esforço"
+  },
+  "2": {
+    "nome": "Em Risco",
+    "descricao": "Eram bons clientes (F e M acima da média) mas estão esfriando — foco de retenção",
+    "acao": "Retenção urgente — maior ROI: recuperar antes de virar Perdido"
+  },
+  "3": {
+    "nome": "Recentes/Promissores",
+    "descricao": "Compraram há pouco, ainda construindo histórico — potencial de crescimento",
+    "acao": "Nutrir relacionamento — incentivar segunda/terceira compra"
+  }
+}
